@@ -1,0 +1,95 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|c:\\users\\usuario\\downloads\\juegomemoriawpf_insanos\\juegomemoriawpf\\ventanadificultad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|solutionrelative:ventanadificultad.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|c:\\users\\usuario\\downloads\\juegomemoriawpf_insanos\\juegomemoriawpf\\ventanadificultad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|solutionrelative:ventanadificultad.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|c:\\users\\usuario\\downloads\\juegomemoriawpf_insanos\\juegomemoriawpf\\ventanajuego.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|solutionrelative:ventanajuego.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|c:\\users\\usuario\\downloads\\juegomemoriawpf_insanos\\juegomemoriawpf\\ventanajuego.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07123EAE-CCEC-1464-0B51-9D523EA64B18}|JuegoMemoriaWPF.csproj|solutionrelative:ventanajuego.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentanaJuego.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaJuego.xaml.cs",
+              "RelativeDocumentMoniker": "VentanaJuego.xaml.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaJuego.xaml.cs",
+              "RelativeToolTip": "VentanaJuego.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwCkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:49:50.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentanaDificultad.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaDificultad.xaml.cs",
+              "RelativeDocumentMoniker": "VentanaDificultad.xaml.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaDificultad.xaml.cs*",
+              "RelativeToolTip": "VentanaDificultad.xaml.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:35:52.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VentanaDificultad.xaml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaDificultad.xaml",
+              "RelativeDocumentMoniker": "VentanaDificultad.xaml",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaDificultad.xaml",
+              "RelativeToolTip": "VentanaDificultad.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T22:35:50.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VentanaJuego.xaml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaJuego.xaml",
+              "RelativeDocumentMoniker": "VentanaJuego.xaml",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\VentanaJuego.xaml",
+              "RelativeToolTip": "VentanaJuego.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-01T21:35:15.319Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

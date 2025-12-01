@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "wnNJ8pJ9FJk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Usuario\\Downloads\\JuegoMemoriaWPF_Insanos\\JuegoMemoriaWPF\\JuegoMemoriaWPF.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Usuario\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.300\\microsoft.net.sdk.compilers.toolset.9.0.300.nupkg.sha512"
+  ],
+  "logs": []
+}

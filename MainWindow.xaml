@@ -1,0 +1,83 @@
+<Window x:Class="JuegoMemoriaWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Inicio de sesión" Height="330" Width="400"
+        WindowStartupLocation="CenterScreen"
+        Background="#0A0E27">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <!-- Título -->
+            <RowDefinition Height="Auto"/>
+            <!-- Formulario y botones -->
+            <RowDefinition Height="Auto"/>
+            <!-- Footer -->
+        </Grid.RowDefinitions>
+
+        <!-- TÍTULO -->
+        <TextBlock Text="Juego de Memoria" 
+                   FontSize="22" FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Foreground="#D1E8E4"
+                   Margin="0,0,0,10"/>
+
+        <!-- FORMULARIO Y BOTONES -->
+        <StackPanel Grid.Row="1" Margin="10,0,10,0">
+            <TextBlock Text="Nombre de usuario:"
+                       Foreground="#D1E8E4"/>
+            <TextBox x:Name="txtUsuarioLogin"
+                     Background="#1B2A49"
+                     Foreground="White"
+                     BorderBrush="#8AC4D0"
+                     BorderThickness="1"
+                     Margin="0,3,0,8"
+                     Padding="5"/>
+
+            <TextBlock Text="Contraseña:"
+                       Foreground="#D1E8E4"/>
+            <PasswordBox x:Name="txtContrasenaLogin"
+                         Background="#1B2A49"
+                         Foreground="White"
+                         BorderBrush="#8AC4D0"
+                         BorderThickness="1"
+                         Margin="0,3,0,8"
+                         Padding="5"/>
+
+            <!-- BOTONES -->
+            <StackPanel Orientation="Horizontal" 
+                        HorizontalAlignment="Center"
+                        Margin="0,3,0,0">
+
+                <Button Content="Entrar" 
+                        Click="BtnEntrar_Click"
+                        Width="90" Margin="5"
+                        Background="#28527A"
+                        Foreground="White"
+                        BorderBrush="#8AC4D0"/>
+
+                <Button Content="Registrar" 
+                        Click="BtnIrRegistro_Click" 
+                        Width="90" Margin="5"
+                        Background="#28527A"
+                        Foreground="White"
+                        BorderBrush="#8AC4D0"/>
+
+                <Button Content="Modo administrador" 
+                        Click="BtnAdmin_Click"
+                        Width="130" Margin="5"
+                        Background="#8AC4D0"
+                        Foreground="#0A0E27"
+                        BorderBrush="#D1E8E4"/>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- FOOTER -->
+        <TextBlock Grid.Row="2"
+                   Text="Admin: usuario 'admin' y código especial."
+                   Foreground="#8AC4D0"
+                   HorizontalAlignment="Center"
+                   FontSize="10"
+                   Margin="0,3,0,0"/>
+    </Grid>
+</Window>

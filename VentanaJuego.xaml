@@ -1,0 +1,135 @@
+<Window x:Class="JuegoMemoriaWPF.VentanaJuego"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Juego de Memoria" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#0A0E27">
+
+    <DockPanel Margin="10">
+
+        <!-- PANEL SUPERIOR -->
+        <Border DockPanel.Dock="Top" Background="#1B2A49" CornerRadius="10" Padding="10" Margin="0 0 0 10">
+            <!-- WrapPanel para acomodar elementos automáticamente -->
+            <WrapPanel VerticalAlignment="Center" ItemHeight="30" ItemWidth="Auto" Orientation="Horizontal">
+
+                <!-- Jugador -->
+                <TextBlock Text="Jugador:" Foreground="#D1E8E4" VerticalAlignment="Center" Margin="0 0 5 0"/>
+                <TextBlock x:Name="lblJugador" Foreground="#00E0FF" FontWeight="Bold" Margin="0 0 20 0"/>
+
+                <!-- Dificultad -->
+                <TextBlock Text="Dificultad:" Foreground="#D1E8E4" VerticalAlignment="Center" Margin="0 0 5 0"/>
+                <TextBlock x:Name="lblDificultadSeleccionada" Foreground="#8AC4D0" FontWeight="Bold" Margin="0 0 15 0"/>
+
+                <Button Content="Seleccionar dificultad"
+                        Click="BtnSeleccionarDificultad_Click"
+                        Background="#28527A"
+                        Foreground="#D1E8E4"
+                        BorderBrush="#00E0FF"
+                        BorderThickness="1.5"
+                        Margin="0 0 10 0" Padding="3 2" Height="28"/>
+
+                <Button Content="Cargar imágenes"
+                        Click="BtnCargarImagenes_Click"
+                        Background="#28527A"
+                        Foreground="#D1E8E4"
+                        BorderBrush="#00E0FF"
+                        BorderThickness="1.5"
+                        Margin="0 0 10 0" Padding="3 2" Height="28"/>
+
+                <Button Content="Eliminar imagen"
+                        Click="BtnEliminarImagen_Click"
+                        Background="#28527A"
+                        Foreground="#D1E8E4"
+                        BorderBrush="#00E0FF"
+                        BorderThickness="1.5"
+                        Margin="0 0 10 0" Padding="3 2" Height="28"/>
+
+                <Button Content="Iniciar juego"
+                        Click="BtnIniciarJuego_Click"
+                        Background="#00E0FF"
+                        Foreground="#0A0E27"
+                        FontWeight="Bold"
+                        BorderThickness="0"
+                        Margin="0 0 10 0" Padding="3 2" Height="28"/>
+
+                <!-- Datos del juego -->
+                <TextBlock Text="Movimientos:" Foreground="#D1E8E4" Margin="10 0 5 0"/>
+                <TextBlock x:Name="lblMovimientos" Foreground="#D1E8E4" Margin="0 0 10 0"/>
+
+                <TextBlock Text="Parejas:" Foreground="#D1E8E4" Margin="0 0 5 0"/>
+                <TextBlock x:Name="lblParejas" Foreground="#D1E8E4" Margin="0 0 10 0"/>
+
+                <TextBlock Text="Tiempo:" Foreground="#D1E8E4" Margin="0 0 5 0"/>
+                <TextBlock x:Name="lblTiempo" Foreground="#00E0FF" FontWeight="Bold" Margin="0 0 10 0"/>
+
+                <TextBlock Text="Vista previa:" Foreground="#D1E8E4" Margin="0 0 5 0"/>
+                <TextBlock x:Name="lblCuentaRegresiva" Foreground="Orange" Margin="0 0 10 0"/>
+
+                <!-- Botones Regresar y Salir con mismo estilo -->
+                <Button Content="Regresar"
+                        Click="BtnRegresarInicio_Click"
+                        Background="#28527A"
+                        Foreground="#D1E8E4"
+                        BorderBrush="#00E0FF"
+                        BorderThickness="1.5"
+                        Margin="0 0 10 0" Padding="3 2" Height="28"/>
+
+                <Button Content="Salir"
+                        Click="BtnSalir_Click"
+                        Background="#28527A"
+                        Foreground="#D1E8E4"
+                        BorderBrush="#00E0FF"
+                        BorderThickness="1.5"
+                        Padding="3 2" Height="28"/>
+
+            </WrapPanel>
+        </Border>
+
+        <!-- PANEL CENTRAL -->
+        <Border Background="#1B2A49" CornerRadius="10" Padding="10">
+            <Grid>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- MINIATURAS -->
+                <GroupBox Header="Imágenes cargadas"
+                          Grid.Row="0"
+                          Foreground="#D1E8E4"
+                          Margin="0 0 0 10"
+                          Background="#1B2A49"
+                          BorderBrush="#28527A">
+
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto"
+                                  VerticalScrollBarVisibility="Disabled"
+                                  Height="120">
+
+                        <ListBox x:Name="lstImagenes"
+                                 Background="#1B2A49"
+                                 BorderBrush="#28527A"
+                                 Foreground="#D1E8E4">
+
+                            <ListBox.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel IsItemsHost="True"/>
+                                </ItemsPanelTemplate>
+                            </ListBox.ItemsPanel>
+
+                        </ListBox>
+
+                    </ScrollViewer>
+                </GroupBox>
+
+                <!-- TABLERO DEL JUEGO -->
+                <ScrollViewer Grid.Row="1">
+                    <UniformGrid x:Name="panelCartas" Rows="2" Columns="4" Margin="0 0 0 10"/>
+                </ScrollViewer>
+
+            </Grid>
+        </Border>
+
+    </DockPanel>
+
+</Window>

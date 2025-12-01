@@ -1,0 +1,2 @@
+2025-12-01 16:57:15 | Jugador: a | Dificultad: Fácil | Movimientos: 3 | Parejas: 1
+2025-12-01 16:59:14 | Jugador: a | Dificultad: Media | Movimientos: 18 | Parejas: 8
